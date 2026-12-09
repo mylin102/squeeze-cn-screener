@@ -1,0 +1,4 @@
+is_squeezed,energy_level,momentum,prev_momentum,squeeze_on,fired,Signal,Close,timestamp,ticker,name,has_houyi,has_whale,composite_score
+False,0,0.7283331553141276,0.6116665204366047,False,True,強烈買入 (爆發),11.920000076293945,2026-12-09 00:00:00,000888.SZ,峨眉山Ａ,False,False,3
+True,0,0.8566667238871255,0.5899999936421711,True,False,買入 (動能增強),14.8100004196167,2026-12-09 00:00:00,301125.SZ,腾亚精工,False,True,4
+True,0,0.8366673787434895,-0.349999745686849,True,False,買入 (動能增強),55.130001068115234,2026-12-09 00:00:00,688621.SS,阳光诺和,False,False,2

@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-10T06:38:28.395712+08:00",
+    "count": 3
+  },
+  "results": [
+    {
+      "is_squeezed": false,
+      "energy_level": 0,
+      "momentum": 0.7283331553141276,
+      "prev_momentum": 0.6116665204366047,
+      "squeeze_on": false,
+      "fired": true,
+      "Signal": "強烈買入 (爆發)",
+      "Close": 11.920000076293945,
+      "timestamp": "2026-12-09 00:00:00",
+      "ticker": "000888.SZ",
+      "name": "峨眉山Ａ",
+      "has_houyi": false,
+      "has_whale": false,
+      "composite_score": 3
+    },
+    {
+      "is_squeezed": true,
+      "energy_level": 0,
+      "momentum": 0.8566667238871255,
+      "prev_momentum": 0.5899999936421711,
+      "squeeze_on": true,
+      "fired": false,
+      "Signal": "買入 (動能增強)",
+      "Close": 14.8100004196167,
+      "timestamp": "2026-12-09 00:00:00",
+      "ticker": "301125.SZ",
+      "name": "腾亚精工",
+      "has_houyi": false,
+      "has_whale": true,
+      "composite_score": 4
+    },
+    {
+      "is_squeezed": true,
+      "energy_level": 0,
+      "momentum": 0.8366673787434895,
+      "prev_momentum": -0.349999745686849,
+      "squeeze_on": true,
+      "fired": false,
+      "Signal": "買入 (動能增強)",
+      "Close": 55.130001068115234,
+      "timestamp": "2026-12-09 00:00:00",
+      "ticker": "688621.SS",
+      "name": "阳光诺和",
+      "has_houyi": false,
+      "has_whale": false,
+      "composite_score": 2
+    }
+  ]
+}
