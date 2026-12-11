@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-11T08:29:02.062793+08:00",
+    "count": 4
+  },
+  "results": [
+    {
+      "is_squeezed": true,
+      "energy_level": 0,
+      "momentum": 0.22666668891906738,
+      "prev_momentum": 0.11333330472310384,
+      "squeeze_on": true,
+      "fired": false,
+      "Signal": "買入 (動能增強)",
+      "Close": 7.059999942779541,
+      "timestamp": "2026-12-10 00:00:00",
+      "ticker": "300464.SZ",
+      "name": "星徽股份",
+      "has_houyi": false,
+      "has_whale": false,
+      "composite_score": 2
+    },
+    {
+      "is_squeezed": true,
+      "energy_level": 0,
+      "momentum": 0.8099988301595049,
+      "prev_momentum": 2.394999186197916,
+      "squeeze_on": true,
+      "fired": false,
+      "Signal": "觀望 (動能減弱)",
+      "Close": 120.0,
+      "timestamp": "2026-12-10 00:00:00",
+      "ticker": "301583.SZ",
+      "name": "托伦斯",
+      "has_houyi": false,
+      "has_whale": false,
+      "composite_score": 0
+    },
+    {
+      "is_squeezed": true,
+      "energy_level": 0,
+      "momentum": -1.7133331298828123,
+      "prev_momentum": -2.0133336385091143,
+      "squeeze_on": true,
+      "fired": false,
+      "Signal": "觀察 (跌勢收斂)",
+      "Close": 41.970001220703125,
+      "timestamp": "2026-12-10 00:00:00",
+      "ticker": "688050.SS",
+      "name": "爱博医疗",
+      "has_houyi": true,
+      "has_whale": false,
+      "composite_score": 2
+    },
+    {
+      "is_squeezed": true,
+      "energy_level": 0,
+      "momentum": 3.051666259765625,
+      "prev_momentum": 2.248332977294922,
+      "squeeze_on": true,
+      "fired": false,
+      "Signal": "買入 (動能增強)",
+      "Close": 37.529998779296875,
+      "timestamp": "2026-12-10 00:00:00",
+      "ticker": "688669.SS",
+      "name": "聚石化学",
+      "has_houyi": false,
+      "has_whale": false,
+      "composite_score": 2
+    }
+  ]
+}

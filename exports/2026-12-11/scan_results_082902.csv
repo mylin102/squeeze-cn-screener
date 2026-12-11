@@ -1,0 +1,5 @@
+is_squeezed,energy_level,momentum,prev_momentum,squeeze_on,fired,Signal,Close,timestamp,ticker,name,has_houyi,has_whale,composite_score
+True,0,0.22666668891906738,0.11333330472310384,True,False,買入 (動能增強),7.059999942779541,2026-12-10 00:00:00,300464.SZ,星徽股份,False,False,2
+True,0,0.8099988301595049,2.394999186197916,True,False,觀望 (動能減弱),120.0,2026-12-10 00:00:00,301583.SZ,托伦斯,False,False,0
+True,0,-1.7133331298828123,-2.0133336385091143,True,False,觀察 (跌勢收斂),41.970001220703125,2026-12-10 00:00:00,688050.SS,爱博医疗,True,False,2
+True,0,3.051666259765625,2.248332977294922,True,False,買入 (動能增強),37.529998779296875,2026-12-10 00:00:00,688669.SS,聚石化学,False,False,2
